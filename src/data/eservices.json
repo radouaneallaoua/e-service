@@ -1,0 +1,114 @@
+[
+  {
+    "id": "1",
+    "name": "gestion cartes",
+    "owner": "EcoLib",
+    "logoUrl": "/e-service.jpeg",
+    "dateAdded": "2025-06-02",
+    "isFavorite": false
+  },
+  {
+    "id": "2",
+    "name": "aa",
+    "owner": "Guichet PROD",
+    "logoUrl": "/e-service.jpeg",
+    "dateAdded": "2025-11-14",
+    "isFavorite": true
+  },
+  {
+    "id": "3",
+    "name": "TIC",
+    "owner": "TE Connectivity",
+    "logoUrl": "/e-service.jpeg",
+    "dateAdded": "2026-01-20",
+    "isFavorite": false
+  },
+  {
+    "id": "4",
+    "name": "app34",
+    "owner": "Guichet PROD",
+    "logoUrl": "/e-service.jpeg",
+    "dateAdded": "2025-09-08",
+    "isFavorite": false
+  },
+  {
+    "id": "5",
+    "name": "facturation en ligne",
+    "owner": "SmartBill",
+    "logoUrl": "/e-service.jpeg",
+    "dateAdded": "2025-04-17",
+    "isFavorite": true
+  },
+  {
+    "id": "6",
+    "name": "suivi colis",
+    "owner": "LogiTrack",
+    "logoUrl": "/e-service.jpeg",
+    "dateAdded": "2026-02-11",
+    "isFavorite": false
+  },
+  {
+    "id": "7",
+    "name": "portail RH",
+    "owner": "Guichet PROD",
+    "logoUrl": "/e-service.jpeg",
+    "dateAdded": "2025-08-30",
+    "isFavorite": false
+  },
+  {
+    "id": "8",
+    "name": "reservation salle",
+    "owner": "OfficeHub",
+    "logoUrl": "/e-service.jpeg",
+    "dateAdded": "2025-12-05",
+    "isFavorite": false
+  },
+  {
+    "id": "9",
+    "name": "gestion stock",
+    "owner": "EcoLib",
+    "logoUrl": "/e-service.jpeg",
+    "dateAdded": "2025-05-22",
+    "isFavorite": true
+  },
+  {
+    "id": "10",
+    "name": "support client",
+    "owner": "TE Connectivity",
+    "logoUrl": "/e-service.jpeg",
+    "dateAdded": "2026-03-01",
+    "isFavorite": false
+  },
+  {
+    "id": "11",
+    "name": "annuaire interne",
+    "owner": "Guichet PROD",
+    "logoUrl": "/e-service.jpeg",
+    "dateAdded": "2025-07-19",
+    "isFavorite": false
+  },
+  {
+    "id": "12",
+    "name": "notes de frais",
+    "owner": "SmartBill",
+    "logoUrl": "/e-service.jpeg",
+    "dateAdded": "2025-10-27",
+    "isFavorite": false
+  },
+    {
+    "id": "13",
+    "name": "test",
+    "owner": "SmartBill",
+    "logoUrl": "/e-service.jpeg",
+    "dateAdded": "2026-02-27",
+    "isFavorite": false
+  },
+   {
+    "id": "14",
+    "name": "Education",
+    "owner": "YesCan",
+    "logoUrl": "/e-service.jpeg",
+    "dateAdded": "2026-03-27",
+    "isFavorite": false
+  }
+]
